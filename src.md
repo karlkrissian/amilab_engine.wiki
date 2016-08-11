@@ -11,4 +11,4 @@ Here is a list of all the FIND_PACKAGE() commands in all the CMakeLists.txt file
   * FIND_PACKAGE( FLEX)
   * FIND_PACKAGE( OpenMP)
 
-Note that some of them are optional or deprecated.
+Note that some of them are optional.
